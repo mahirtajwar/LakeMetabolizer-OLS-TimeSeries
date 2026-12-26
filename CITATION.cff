@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this workflow, please cite this repository and the original LakeMetabolizer publication."
+title: "LakeMetabolizer OLS Time-Series Workflow: Stephens Lake"
+type: software
+authors:
+  - family-names: Tajwar
+    given-names: Mahir
+    affiliation: Vanderbilt University
+license: GPL-2.0-or-later
+repository-code: "https://github.com/mahirtajwar/LakeMetabolizer-OLS-TimeSeries"
+keywords:
+  - lake metabolism
+  - dissolved oxygen
+  - ordinary least squares
+  - diel variability
+  - ecosystem respiration
+references:
+  - type: article
+    title: "LakeMetabolizer: an R package for estimating lake metabolism from free-water oxygen using diverse statistical models"
+    authors:
+      - family-names: Winslow
+        given-names: Luke A.
+      - family-names: Zwart
+        given-names: Jacob A.
+      - family-names: Batt
+        given-names: Ryan D.
+      - family-names: Dugan
+        given-names: Hilary A.
+      - family-names: Woolway
+        given-names: R. Iestyn
+      - family-names: Corman
+        given-names: Jessica R.
+      - family-names: Hanson
+        given-names: Paul C.
+      - family-names: Read
+        given-names: Jordan S.
+    journal: Inland Waters
+    year: 2016
+    volume: 6
+    issue: 4
+    start: 622
+    end: 636
+    doi: 10.1080/IW-6.4.883
